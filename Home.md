@@ -40,29 +40,6 @@ Action-Adventure, Puzzle, Narrative
 
 ---
 
-### Overview
-
-Welcome to the official wiki for "Mega Malacius." This section provides a brief overview of the game, its genre, and what sets it apart from other gaming experiences.
-
-#### Game Title
-
-**Mega Malacius**
-
-#### Genre
-
-Action-Adventure, Narrative
-
-#### Key Features
-
-- **Dynamic World Scaling:** Explore miniature worlds with the ability to dynamically change your size, altering your perspective and abilities.
-- **Visually Enchanting Miniature Worlds:** Immerse yourself in intricate, visually stunning miniature environments.
-- **Cooperative Multiplayer Mode:** Team up with friends to tackle challenges and puzzles together.
-- **Thoughtful Narrative:** Experience a narrative that delves into the player history.
-
-#### What Sets "Mega Malacius" Apart
-
-"Mega Malacius" distinguishes itself with its dynamic world scaling mechanic, emotional character development, and visually enchanting miniature worlds. Unlike other games, "Mega Malacius" combines these elements to provide players with a unique and emotionally resonant gaming experience.
-
 ### Storyline
 
 Unveil the narrative of "Mega Malacius," which follows the journey of Dr. Ignatius Malacius. Dive into the story, discover the character's motivations, and explore the overarching plot.
@@ -81,7 +58,7 @@ Delve into the core gameplay mechanics that make "Mega Malacius" a unique gaming
 
 #### Dynamic World Scaling
 
-In "Mega Malacius," players have the ability to dynamically change their size, altering their perspective, abilities, and interaction with the environment. This central gameplay mechanic is used to navigate miniature worlds, solve puzzles, and overcome obstacles.
+In "Mega Malacius," players have the ability to dynamically change their size, altering their perspective, abilities, and interaction with the environment. This central gameplay mechanic is used to navigate miniature worlds, collect objects, and overcome obstacles.
 
 #### Size-Altering Abilities
 
@@ -101,7 +78,7 @@ Meet the characters that populate the world of "Mega Malacius."
 
 #### Dr. Ignatius Malacius
 
-Dr. Ignatius Malacius is the central character of the game. As a once-malicious scientist, players will guide him through a transformative journey of redemption and self-discovery. Dr. Malacius's character development is at the core of the game's narrative.
+Dr. Ignatius Malacius is the central character of the game. As a once-malicious scientist, players will guide him through a transformative journey of redemption and self-discovery.
 
 #### Supporting Characters
 
@@ -111,13 +88,12 @@ Throughout the game, players will encounter supporting characters, allies, and a
 
 Discover the diverse miniature worlds that players will explore in "Mega Malacius."
 
-### Laboratory Planet
+### Materials Planet
 
-Goal: You must gather materials in the first tiny world you find yourself in to create an auxiliary laboratory.
+Goal: You must gather materials in the first tiny world to travel to others esentials worlds.
 Mood/Theme: Kaio-Sama type planet where you find metals, wood, and glass to create the laboratory.
 Materials: Glass, metal, and wood. 
 Enemies: No enemies. 
-NPC: Only appear once you build the laboratory.
 
 ### Machine Planet
 
@@ -129,21 +105,11 @@ NPCs: As soon as you arrive on the planet, the only sane machine asks you to sav
 
 ### Square Planet
 
-Goal: You must gather materials in the first tiny world you find yourself in to create an auxiliary laboratory.
-Mood/Theme: Kaio-Sama type planet where you find metals, wood, and glass to create the laboratory.
-Materials: Glass, metal, and wood. No enemies, NPCs only appear once you build the laboratory.
+Goal: recolect usbs to put ob the main enemy.
+Mood/Theme: alien world/ machines control.
+Enemy: Angry cube robot.
+Npc: Michimu your magic guide.
 
-### Multiplayer Modes
-
-For players who enjoy cooperative play, "Mega Malacius" offers exciting multiplayer modes.
-
-#### Cooperative Multiplayer Mode
-
-In this mode, players can team up with friends to tackle challenges, and explore the miniature worlds together. Cooperation and communication are key to success.
-
-#### Challenge Mode
-
-Challenge Mode introduces competitive aspects to the game, including specially designed puzzles and time-based trials. Players can compete for high scores and achievements, adding replayability and a competitive edge to the game.
 
 ### Victory Conditions
 
@@ -158,13 +124,14 @@ The primary victory condition in "Mega Malacius" is to collect specific material
 
 Meet the talented individuals behind the creation of "Mega Malacius." The development team's passion and dedication have brought the game to life.
 
+Kelly Chara
+Sebastian Ruiz
+Carlos Villa
+
 #### Tools and Technologies
 
-Discover the software, engines, and technologies used during the game's development. This section provides insight into the technical aspects of bringing "Mega Malacius" to fruition.
+We used Unity as our game engine.
 
-#### Challenges and Achievements
-
-Reflect on the challenges faced during development and the significant milestones achieved along the way. The journey of creating "Mega Malacius" is filled with lessons learned and achievements to celebrate.
 
 ### Community and Support
 
